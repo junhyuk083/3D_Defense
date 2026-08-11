@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\junhy\\Documents\\GitHub\\3D_Defense\\3D_Defense\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A971595-6EE3-0E2A-4A8B-AB71AE007B92}|Assembly-CSharp.csproj|c:\\users\\junhy\\documents\\github\\3d_defense\\3d_defense\\assets\\scripts\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A971595-6EE3-0E2A-4A8B-AB71AE007B92}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\junhy\\Documents\\GitHub\\3D_Defense\\3D_Defense\\Assets\\Scripts\\Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Controller.cs",
+              "ToolTip": "C:\\Users\\junhy\\Documents\\GitHub\\3D_Defense\\3D_Defense\\Assets\\Scripts\\Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Controller.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T08:52:12.734Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
